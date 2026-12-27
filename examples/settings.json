@@ -1,0 +1,8 @@
+{
+  // Размеры для примера. Для своей ведомости возьмите их из проекта или каталога изготовителя.
+  "transitionLengthMm": 300,
+  "tapLengthMm": 100,
+  "teeBranchLengthMm": 100,
+  "teeEndLengthMm": 50,
+  "perimeterBandsMm": [1000, 2000, 3000, 4000]
+}
