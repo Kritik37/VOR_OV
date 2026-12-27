@@ -79,3 +79,7 @@ dotnet run --project src/VorOv -- examples/specification.xlsx vor.xlsx examples/
 ```
 dotnet test tests/VorOv.Tests
 ```
+
+## Лицензия
+
+[MIT](LICENSE)
